@@ -24,13 +24,13 @@ admin utility.
 
 %prep
 %setup -q
-%patch0 -p1
-%patch1 -p1
-%patch2 -p0 -b .typos
-%patch3 -p0
-%patch4 -p0
-%patch5 -p1
-%patch6 -p1 -b .udev
+%patch 0 -p1
+%patch 1 -p1
+%patch 2 -p0 -b .typos
+%patch 3 -p0
+%patch 4 -p0
+%patch 5 -p1
+%patch 6 -p1 -b .udev
 
 %install
 install -d %{buildroot}/%{_sysconfdir}/sysconfig/network-scripts
